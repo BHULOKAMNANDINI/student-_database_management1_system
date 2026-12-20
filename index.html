@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Management System</h1>
+        <p class="subtitle">Manage Your Student Records Easily</p>
+
+        <!-- Dashboard -->
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+        </div>
+
+        <!-- Add Student Form -->
+        <div class="form-box">
+
+            <h2>Add New Student</h2>
+
+            <form id="studentForm">
+
+                <input type="text"
+                    id="studentId"
+                    placeholder="Enter Student ID"
+                    required>
+
+                <input type="text"
+                    id="studentName"
+                    placeholder="Enter Student Name"
+                    required>
+
+                <input type="number"
+                    id="studentAge"
+                    placeholder="Enter Age"
+                    min="1"
+                    max="120"
+                    required>
+
+                <input type="email"
+                    id="studentEmail"
+                    placeholder="Enter Email"
+                    required>
+
+                <input type="text"
+                    id="studentDepartment"
+                    placeholder="Enter Department"
+                    required>
+
+                <button type="submit" id="submitBtn">
+                    Add Student
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Student Records -->
+        <div class="table-box">
+
+            <h2>Student Records</h2>
+
+            <input type="text"
+                id="searchInput"
+                placeholder="Search by ID or Name...">
+
+            <div class="table-scroll">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Age</th>
+                            <th>Email</th>
+                            <th>Department</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
